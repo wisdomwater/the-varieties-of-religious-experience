@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "the-varieties-of-religious-experience",
+  "workType": "adaptation",
+  "title": "The Varieties of Religious Experience",
+  "subtitle": "100 Days Exploring Faith, Consciousness, and the Human Search for Meaning",
+  "author": "Michael Collins",
+  "sourceAuthors": [
+    "William James"
+  ],
+  "sourceWorks": [
+    {
+      "title": "The Varieties of Religious Experience: A Study in Human Nature",
+      "authors": [
+        "William James"
+      ],
+      "edition": "New York: Longmans, Green, and Co., 1902; Gifford Lectures delivered at Edinburgh in 1901-1902.",
+      "provenance": "Maintainer-supplied source: https://archive.org/details/varietiesofrelig00jameuoft/page/n5/mode/2up. Internet Archive item varietiesofrelig00jameuoft identifies William James, publication year 1902, and publisher New York: Longmans. James wrote the original English lectures; no translator is involved. The contemporary opening aphorisms, reflections, hundred-day sequence, and nine-part arrangement belong to Michael Collins's adaptation, not verbatim quotations or James's original lecture sequence."
+    }
+  ],
+  "summary": "One hundred contemporary readings explore William James’s inquiry into religious experience: belief, suffering, conversion, saintliness, mysticism, and the consequences of faith in human life.",
+  "description": "Michael Collins adapts William James’s 1902 classic into one hundred daily readings arranged in nine thematic sections, with a preface and epilogue. Each reading combines a modern opening aphorism with reflective prose; there are no added prayers or exercises. The book considers healthy-mindedness, the sick soul, divided identity, conversion, saintliness, mystical consciousness, philosophy, and prayer. It invites curiosity across traditions while distinguishing the psychological origins of belief, its practical fruits, and the question of its truth. Contemporary discussion of near-death experiences frames the inquiry without presenting a settled explanation. These are modern reflections inspired by James, not a verbatim edition or a claim that he wrote the daily readings.",
+  "keywords": [
+    "William James",
+    "religious experience",
+    "psychology of religion",
+    "pragmatism",
+    "mysticism",
+    "conversion",
+    "Gifford Lectures"
+  ],
+  "themes": [
+    "attention",
+    "uncertainty",
+    "spiritual-growth",
+    "suffering",
+    "compassion",
+    "surrender",
+    "hope"
+  ],
+  "traditions": [
+    "Philosophy of religion",
+    "Psychology of religion",
+    "Comparative spirituality"
+  ],
+  "language": "en",
+  "cover": {
+    "front": "artwork/cover.png"
+  },
+  "publication": {
+    "status": "draft",
+    "edition": null,
+    "publishedAt": null,
+    "freeWebEligibleAt": null,
+    "rightsStatus": "unresolved",
+    "metadataReview": "pending"
+  },
+  "links": {
+    "github": "https://github.com/wisdomwater/the-varieties-of-religious-experience"
+  },
+  "formats": [
+    "pdf",
+    "paperback",
+    "epub",
+    "docx",
+    "md"
+  ]
+}

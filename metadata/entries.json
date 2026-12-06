@@ -1,0 +1,1433 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "preface": {
+      "contentId": "preface",
+      "summary": "The adapter introduces James through questions about near-death experiences and competing interpretations, inviting curiosity without confusing comforting beliefs with established truth.",
+      "keywords": [
+        "Preface",
+        "William James",
+        "religious experience"
+      ],
+      "themes": [
+        "uncertainty",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 8
+    },
+    "reading-001": {
+      "contentId": "reading-001",
+      "summary": "Religious inquiry begins with lived experience rather than inherited teaching alone.",
+      "keywords": [
+        "Day 1 — The Mystery of Human Experience",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-002": {
+      "contentId": "reading-002",
+      "summary": "Explaining the origins of a belief leaves its truth an open question.",
+      "keywords": [
+        "Day 2 — Beyond the Origins of Belief",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-003": {
+      "contentId": "reading-003",
+      "summary": "Causal explanation and understanding personal meaning answer different questions.",
+      "keywords": [
+        "Day 3 — The Difference Between Explanation and Understanding",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-004": {
+      "contentId": "reading-004",
+      "summary": "The effects of belief on human conduct help reveal its practical worth.",
+      "keywords": [
+        "Day 4 — Judging a Tree by Its Fruits",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-005": {
+      "contentId": "reading-005",
+      "summary": "Unusual sensitivity may bring both suffering and insight into human possibilities.",
+      "keywords": [
+        "Day 5 — The Extraordinary Within the Ordinary Mind",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-006": {
+      "contentId": "reading-006",
+      "summary": "Personal religious encounters precede and exceed institutional forms.",
+      "keywords": [
+        "Day 6 — Religion Beyond Institutions",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-007": {
+      "contentId": "reading-007",
+      "summary": "Religious feeling directs familiar human emotions toward a sacred significance.",
+      "keywords": [
+        "Day 7 — The Many Faces of Religious Feeling",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-008": {
+      "contentId": "reading-008",
+      "summary": "Our response to what we consider divine shapes the character of religious life.",
+      "keywords": [
+        "Day 8 — Our Relationship with the Divine",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-009": {
+      "contentId": "reading-009",
+      "summary": "Solemn wonder recognizes the weight and mystery of existence.",
+      "keywords": [
+        "Day 9 — The Power of Solemn Wonder",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-010": {
+      "contentId": "reading-010",
+      "summary": "Unseen realities can influence life even without ordinary sensory perception.",
+      "keywords": [
+        "Day 10 — The Reality of the Unseen",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-011": {
+      "contentId": "reading-011",
+      "summary": "A felt presence may exceed a person's capacity to explain the experience.",
+      "keywords": [
+        "Day 11 — The Presence We Cannot Explain",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-012": {
+      "contentId": "reading-012",
+      "summary": "Deep personal conviction does not always depend on an articulate explanation.",
+      "keywords": [
+        "Day 12 — When Experience Becomes Conviction",
+        "William James",
+        "The Nature of Religious Experience"
+      ],
+      "themes": [
+        "attention",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-013": {
+      "contentId": "reading-013",
+      "summary": "Some people encounter happiness as a natural orientation toward existence.",
+      "keywords": [
+        "Day 13 — The Natural Happiness of Being",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-014": {
+      "contentId": "reading-014",
+      "summary": "The once-born disposition finds spiritual meaning without a crisis of despair.",
+      "keywords": [
+        "Day 14 — The Once-Born Soul",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-015": {
+      "contentId": "reading-015",
+      "summary": "A welcoming disposition brings the goodness of life into view.",
+      "keywords": [
+        "Day 15 — Seeing the Good in Everything",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-016": {
+      "contentId": "reading-016",
+      "summary": "Attention helps shape whether the world feels hospitable or threatening.",
+      "keywords": [
+        "Day 16 — The World as a Place of Welcome",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-017": {
+      "contentId": "reading-017",
+      "summary": "Belief may affect how people experience and endure hardship.",
+      "keywords": [
+        "Day 17 — The Healing Power of Belief",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-018": {
+      "contentId": "reading-018",
+      "summary": "Thought participates in lived experience rather than merely describing it.",
+      "keywords": [
+        "Day 18 — The Mind's Influence on Experience",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-019": {
+      "contentId": "reading-019",
+      "summary": "Relaxing a struggle can sometimes allow a change that effort cannot force.",
+      "keywords": [
+        "Day 19 — Salvation Through Relaxation",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-020": {
+      "contentId": "reading-020",
+      "summary": "Trust makes room for life without requiring certainty about its outcomes.",
+      "keywords": [
+        "Day 20 — The Courage to Trust",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-021": {
+      "contentId": "reading-021",
+      "summary": "Optimism becomes limited when it refuses to acknowledge suffering.",
+      "keywords": [
+        "Day 21 — When Optimism Refuses to See",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-022": {
+      "contentId": "reading-022",
+      "summary": "A philosophy of life needs room for experiences that challenge happiness.",
+      "keywords": [
+        "Day 22 — The Limits of a Happy Philosophy",
+        "William James",
+        "Healthy-Mindedness"
+      ],
+      "themes": [
+        "trust",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-023": {
+      "contentId": "reading-023",
+      "summary": "Accounts of despair deserve a place beside accounts of joy.",
+      "keywords": [
+        "Day 23 — The Other Side of Happiness",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-024": {
+      "contentId": "reading-024",
+      "summary": "The twice-born disposition seeks a transformed understanding after inner crisis.",
+      "keywords": [
+        "Day 24 — The Twice-Born Soul",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-025": {
+      "contentId": "reading-025",
+      "summary": "Awareness of loss can unsettle happiness even while it is present.",
+      "keywords": [
+        "Day 25 — The Fragility of Our Joys",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-026": {
+      "contentId": "reading-026",
+      "summary": "Achievement can leave the question of life's meaning unresolved.",
+      "keywords": [
+        "Day 26 — When Success Loses Its Meaning",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-027": {
+      "contentId": "reading-027",
+      "summary": "The loss of familiar pleasure exposes a deeper search for meaning.",
+      "keywords": [
+        "Day 27 — The Loss of Life's Sweetness",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-028": {
+      "contentId": "reading-028",
+      "summary": "Inner darkness can alter the meaning of an otherwise unchanged world.",
+      "keywords": [
+        "Day 28 — The Darkness Within Consciousness",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-029": {
+      "contentId": "reading-029",
+      "summary": "Fear may reach beneath particular worries to existence itself.",
+      "keywords": [
+        "Day 29 — The Fear Beneath Existence",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-030": {
+      "contentId": "reading-030",
+      "summary": "Intellectual arguments may fail to comfort a person in profound distress.",
+      "keywords": [
+        "Day 30 — When Reason Cannot Console",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-031": {
+      "contentId": "reading-031",
+      "summary": "Mortality confronts human projects with their fragility and limits.",
+      "keywords": [
+        "Day 31 — The Burden of Human Mortality",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-032": {
+      "contentId": "reading-032",
+      "summary": "The reality of evil resists an account of life built on goodness alone.",
+      "keywords": [
+        "Day 32 — The Problem of Evil",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-033": {
+      "contentId": "reading-033",
+      "summary": "Optimistic explanations cannot fully answer every experience of suffering.",
+      "keywords": [
+        "Day 33 — What Optimism Cannot Answer",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-034": {
+      "contentId": "reading-034",
+      "summary": "Deliverance seeks an understanding deep enough to include life's darkness.",
+      "keywords": [
+        "Day 34 — The Search for a Deeper Deliverance",
+        "William James",
+        "The Sick Soul"
+      ],
+      "themes": [
+        "suffering",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-035": {
+      "contentId": "reading-035",
+      "summary": "The self contains competing impulses rather than a single settled voice.",
+      "keywords": [
+        "Day 35 — The Many Selves Within Us",
+        "William James",
+        "The Divided Self"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "freedom"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-036": {
+      "contentId": "reading-036",
+      "summary": "Desire and moral aspiration can pull a person in opposing directions.",
+      "keywords": [
+        "Day 36 — The Struggle Between Desire and Ideal",
+        "William James",
+        "The Divided Self"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "freedom"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-037": {
+      "contentId": "reading-037",
+      "summary": "An unquiet heart reveals the strain of living without inner integration.",
+      "keywords": [
+        "Day 37 — Living with an Unquiet Heart",
+        "William James",
+        "The Divided Self"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "freedom"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-038": {
+      "contentId": "reading-038",
+      "summary": "Conflicting inner commitments can divide a person's experience of life.",
+      "keywords": [
+        "Day 38 — When Our Inner Worlds Collide",
+        "William James",
+        "The Divided Self"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "freedom"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-039": {
+      "contentId": "reading-039",
+      "summary": "The wish for wholeness reaches beyond merely suppressing unwanted impulses.",
+      "keywords": [
+        "Day 39 — The Longing to Become Whole",
+        "William James",
+        "The Divided Self"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "freedom"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-040": {
+      "contentId": "reading-040",
+      "summary": "Inner unity may grow gradually as a person's priorities change.",
+      "keywords": [
+        "Day 40 — The Gradual Unification of the Self",
+        "William James",
+        "The Divided Self"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "freedom"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-041": {
+      "contentId": "reading-041",
+      "summary": "Transformation can involve the loosening of an established identity.",
+      "keywords": [
+        "Day 41 — When an Old Identity Falls Away",
+        "William James",
+        "The Divided Self"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "freedom"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-042": {
+      "contentId": "reading-042",
+      "summary": "A new organizing commitment can give the divided self a different center.",
+      "keywords": [
+        "Day 42 — Finding a New Center of Gravity",
+        "William James",
+        "The Divided Self"
+      ],
+      "themes": [
+        "spiritual-growth",
+        "freedom"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-043": {
+      "contentId": "reading-043",
+      "summary": "Conversion concerns a reorientation of life rather than a label alone.",
+      "keywords": [
+        "Day 43 — The Meaning of Conversion",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-044": {
+      "contentId": "reading-044",
+      "summary": "A previously peripheral concern can become the center of personal identity.",
+      "keywords": [
+        "Day 44 — The Shifting Center of the Self",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-045": {
+      "contentId": "reading-045",
+      "summary": "Small influences may prepare a transformation long before it becomes visible.",
+      "keywords": [
+        "Day 45 — The Seeds of Transformation",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-046": {
+      "contentId": "reading-046",
+      "summary": "Spiritual change can ripen through a slow and uneven process.",
+      "keywords": [
+        "Day 46 — The Slow Ripening of the Soul",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-047": {
+      "contentId": "reading-047",
+      "summary": "Processes outside conscious awareness may participate in personal change.",
+      "keywords": [
+        "Day 47 — The Hidden Work of the Subconscious",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-048": {
+      "contentId": "reading-048",
+      "summary": "An apparently sudden conversion may emerge from a longer hidden preparation.",
+      "keywords": [
+        "Day 48 — When Change Comes Suddenly",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-049": {
+      "contentId": "reading-049",
+      "summary": "Self-surrender can open possibilities that deliberate control cannot produce.",
+      "keywords": [
+        "Day 49 — The Mystery of Self-Surrender",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-050": {
+      "contentId": "reading-050",
+      "summary": "Willpower has limits when it tries to force inner transformation.",
+      "keywords": [
+        "Day 50 — The Limits of Willpower",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-051": {
+      "contentId": "reading-051",
+      "summary": "Releasing an exhausting struggle may make room for a different relationship to life.",
+      "keywords": [
+        "Day 51 — Letting Go of the Struggle",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-052": {
+      "contentId": "reading-052",
+      "summary": "Feeling received can replace isolation with a sense of belonging.",
+      "keywords": [
+        "Day 52 — The Experience of Being Received",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-053": {
+      "contentId": "reading-053",
+      "summary": "Intense emotion and lasting transformation need to be considered separately.",
+      "keywords": [
+        "Day 53 — The Difference Between Feeling and Transformation",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-054": {
+      "contentId": "reading-054",
+      "summary": "The significance of conversion appears in the person one becomes over time.",
+      "keywords": [
+        "Day 54 — Becoming a New Kind of Person",
+        "William James",
+        "Conversion"
+      ],
+      "themes": [
+        "surrender",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-055": {
+      "contentId": "reading-055",
+      "summary": "Religious experience can reshape enduring habits and character.",
+      "keywords": [
+        "Day 55 — The Transformation of Character",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-056": {
+      "contentId": "reading-056",
+      "summary": "A stronger affection can reorder desires that argument alone cannot change.",
+      "keywords": [
+        "Day 56 — The Power of a Higher Affection",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-057": {
+      "contentId": "reading-057",
+      "summary": "Commitment to something larger can reorganize the concerns of daily life.",
+      "keywords": [
+        "Day 57 — A Life Rooted in Something Greater",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-058": {
+      "contentId": "reading-058",
+      "summary": "An inward sense of peace may change how a person meets difficulty.",
+      "keywords": [
+        "Day 58 — The Peace That Changes Everything",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-059": {
+      "contentId": "reading-059",
+      "summary": "Spiritual freedom can loosen fear's control without removing every danger.",
+      "keywords": [
+        "Day 59 — Freedom from the Tyranny of Fear",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-060": {
+      "contentId": "reading-060",
+      "summary": "The fruits of faith include a widening capacity to care for others.",
+      "keywords": [
+        "Day 60 — The Enlargement of Compassion",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-061": {
+      "contentId": "reading-061",
+      "summary": "An open heart expresses itself through generosity rather than possession alone.",
+      "keywords": [
+        "Day 61 — The Generosity of an Open Heart",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-062": {
+      "contentId": "reading-062",
+      "summary": "Simplicity examines which desires support a meaningful life.",
+      "keywords": [
+        "Day 62 — Simplicity and the Purification of Desire",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-063": {
+      "contentId": "reading-063",
+      "summary": "Voluntary poverty questions the hold of possessions on identity and freedom.",
+      "keywords": [
+        "Day 63 — The Meaning of Voluntary Poverty",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-064": {
+      "contentId": "reading-064",
+      "summary": "Self-denial may express courage when it serves a deeper commitment.",
+      "keywords": [
+        "Day 64 — The Courage of Self-Denial",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-065": {
+      "contentId": "reading-065",
+      "summary": "Spiritual maturity recognizes the dignity of people beyond familiar boundaries.",
+      "keywords": [
+        "Day 65 — The Dignity of Every Human Being",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-066": {
+      "contentId": "reading-066",
+      "summary": "Devotion becomes dangerous when conviction hardens into fanaticism.",
+      "keywords": [
+        "Day 66 — When Devotion Becomes Fanaticism",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-067": {
+      "contentId": "reading-067",
+      "summary": "Religious intensity needs judgment about the harms of excess.",
+      "keywords": [
+        "Day 67 — The Dangers of Spiritual Excess",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-068": {
+      "contentId": "reading-068",
+      "summary": "Self-sacrifice requires discernment rather than unlimited self-erasure.",
+      "keywords": [
+        "Day 68 — The Limits of Self-Sacrifice",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-069": {
+      "contentId": "reading-069",
+      "summary": "Saintly ideals meet practical tensions within an imperfect social world.",
+      "keywords": [
+        "Day 69 — The Saint in an Imperfect World",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-070": {
+      "contentId": "reading-070",
+      "summary": "The practical fruits of a life help assess the character of its spirituality.",
+      "keywords": [
+        "Day 70 — By Their Fruits We Shall Know Them",
+        "William James",
+        "Saintliness"
+      ],
+      "themes": [
+        "compassion",
+        "humility"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-071": {
+      "contentId": "reading-071",
+      "summary": "Ordinary awareness may not exhaust the possibilities of consciousness.",
+      "keywords": [
+        "Day 71 — The Hidden Depths of Consciousness",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-072": {
+      "contentId": "reading-072",
+      "summary": "Some experiences resist expression in ordinary language.",
+      "keywords": [
+        "Day 72 — When Words Fall Silent",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-073": {
+      "contentId": "reading-073",
+      "summary": "Mystical experience may carry a strong feeling of insight or knowing.",
+      "keywords": [
+        "Day 73 — The Feeling of Knowing",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-074": {
+      "contentId": "reading-074",
+      "summary": "Altered experiences of time can change how a moment is understood.",
+      "keywords": [
+        "Day 74 — Moments Beyond Ordinary Time",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-075": {
+      "contentId": "reading-075",
+      "summary": "A sense of being carried can accompany a loosening of deliberate control.",
+      "keywords": [
+        "Day 75 — The Experience of Being Carried",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-076": {
+      "contentId": "reading-076",
+      "summary": "Familiar things can disclose an unexpected depth of mystery.",
+      "keywords": [
+        "Day 76 — The Mystery in Familiar Things",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-077": {
+      "contentId": "reading-077",
+      "summary": "A greater presence may be experienced as immediate rather than inferred.",
+      "keywords": [
+        "Day 77 — The Sense of a Greater Presence",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-078": {
+      "contentId": "reading-078",
+      "summary": "The usual boundaries of self can soften in exceptional states of awareness.",
+      "keywords": [
+        "Day 78 — The Dissolving Boundaries of Self",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-079": {
+      "contentId": "reading-079",
+      "summary": "Different traditions give mystical experience different languages and interpretations.",
+      "keywords": [
+        "Day 79 — The Many Languages of Mysticism",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-080": {
+      "contentId": "reading-080",
+      "summary": "Divine union describes an experience whose meaning depends partly on interpretation.",
+      "keywords": [
+        "Day 80 — The Experience of Divine Union",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-081": {
+      "contentId": "reading-081",
+      "summary": "Mystical consciousness can seem to reconcile ordinarily opposed categories.",
+      "keywords": [
+        "Day 81 — When Opposites Become One",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-082": {
+      "contentId": "reading-082",
+      "summary": "The effects of a revelation may outlast its brief intensity.",
+      "keywords": [
+        "Day 82 — The Afterglow of Revelation",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-083": {
+      "contentId": "reading-083",
+      "summary": "Personal experience can carry authority for its recipient without compelling others.",
+      "keywords": [
+        "Day 83 — The Authority of Personal Experience",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-084": {
+      "contentId": "reading-084",
+      "summary": "Mystical conviction does not by itself establish a universally binding proof.",
+      "keywords": [
+        "Day 84 — What Mysticism Can and Cannot Prove",
+        "William James",
+        "Mysticism"
+      ],
+      "themes": [
+        "divine-presence",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-085": {
+      "contentId": "reading-085",
+      "summary": "Religious understanding may develop after an experience has already taken hold.",
+      "keywords": [
+        "Day 85 — When Feeling Precedes Understanding",
+        "William James",
+        "Philosophy and Prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-086": {
+      "contentId": "reading-086",
+      "summary": "Reason can examine religious claims while recognizing its explanatory limits.",
+      "keywords": [
+        "Day 86 — The Limits of Religious Reasoning",
+        "William James",
+        "Philosophy and Prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-087": {
+      "contentId": "reading-087",
+      "summary": "Pragmatic inquiry asks what a belief changes in lived experience.",
+      "keywords": [
+        "Day 87 — What Difference Does a Belief Make?",
+        "William James",
+        "Philosophy and Prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-088": {
+      "contentId": "reading-088",
+      "summary": "Doctrinal language and the actual conduct of life can diverge.",
+      "keywords": [
+        "Day 88 — The Distance Between Doctrine and Life",
+        "William James",
+        "Philosophy and Prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-089": {
+      "contentId": "reading-089",
+      "summary": "Beauty can communicate religious meaning beyond abstract argument.",
+      "keywords": [
+        "Day 89 — Beauty as a Language of Faith",
+        "William James",
+        "Philosophy and Prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-090": {
+      "contentId": "reading-090",
+      "summary": "Sacrifice and confession express ways of responding to moral and spiritual need.",
+      "keywords": [
+        "Day 90 — The Meaning of Sacrifice and Confession",
+        "William James",
+        "Philosophy and Prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-091": {
+      "contentId": "reading-091",
+      "summary": "Prayer is considered as a lived relationship rather than a formula alone.",
+      "keywords": [
+        "Day 91 — Prayer as Living Relationship",
+        "William James",
+        "Philosophy and Prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-092": {
+      "contentId": "reading-092",
+      "summary": "Subconscious processes and sacred interpretations remain distinct questions.",
+      "keywords": [
+        "Day 92 — The Subconscious and the Sacred",
+        "William James",
+        "Philosophy and Prayer"
+      ],
+      "themes": [
+        "prayer",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-093": {
+      "contentId": "reading-093",
+      "summary": "Different religious lives may share recurring patterns without becoming identical.",
+      "keywords": [
+        "Day 93 — The Common Heart of Religion",
+        "William James",
+        "The Meaning of Experience"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-094": {
+      "contentId": "reading-094",
+      "summary": "Uneasiness can move a person beyond an established sense of self.",
+      "keywords": [
+        "Day 94 — The Uneasiness That Calls Us Beyond Ourselves",
+        "William James",
+        "The Meaning of Experience"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-095": {
+      "contentId": "reading-095",
+      "summary": "Deliverance names a change in how a person inhabits life's difficulties.",
+      "keywords": [
+        "Day 95 — The Experience of Deliverance",
+        "William James",
+        "The Meaning of Experience"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty"
+      ],
+      "readingMinutes": 3
+    },
+    "reading-096": {
+      "contentId": "reading-096",
+      "summary": "The possibility of a larger consciousness invites inquiry without settling its truth.",
+      "keywords": [
+        "Day 96 — The Possibility of a Larger Consciousness",
+        "William James",
+        "The Meaning of Experience"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-097": {
+      "contentId": "reading-097",
+      "summary": "An unseen conviction may have visible consequences in human life.",
+      "keywords": [
+        "Day 97 — When the Unseen Changes the Seen",
+        "William James",
+        "The Meaning of Experience"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-098": {
+      "contentId": "reading-098",
+      "summary": "Scientific explanations of origins do not necessarily settle questions of meaning.",
+      "keywords": [
+        "Day 98 — The Limits of Scientific Explanation",
+        "William James",
+        "The Meaning of Experience"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-099": {
+      "contentId": "reading-099",
+      "summary": "Intellectual humility leaves room for a universe beyond current certainties.",
+      "keywords": [
+        "Day 99 — A Universe Larger Than Our Certainties",
+        "William James",
+        "The Meaning of Experience"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "reading-100": {
+      "contentId": "reading-100",
+      "summary": "The inquiry ends with openness to an unfinished mystery rather than a final system.",
+      "keywords": [
+        "Day 100 — The Unfinished Mystery of Existence",
+        "William James",
+        "The Meaning of Experience"
+      ],
+      "themes": [
+        "hope",
+        "uncertainty"
+      ],
+      "readingMinutes": 4
+    },
+    "epilogue": {
+      "contentId": "epilogue",
+      "summary": "The closing reflection holds science, philosophy, and spiritual experience in an open inquiry, asking how beliefs bear fruit without treating any one interpretation as final.",
+      "keywords": [
+        "Epilogue",
+        "William James",
+        "religious experience"
+      ],
+      "themes": [
+        "uncertainty",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 5
+    }
+  }
+}
