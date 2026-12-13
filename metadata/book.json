@@ -48,12 +48,12 @@
     "front": "artwork/cover.png"
   },
   "publication": {
-    "status": "draft",
-    "edition": null,
-    "publishedAt": null,
+    "status": "published",
+    "edition": "v2026.12.12",
+    "publishedAt": "2026-12-12",
     "freeWebEligibleAt": null,
     "rightsStatus": "unresolved",
-    "metadataReview": "pending"
+    "metadataReview": "approved"
   },
   "links": {
     "github": "https://github.com/wisdomwater/the-varieties-of-religious-experience"
